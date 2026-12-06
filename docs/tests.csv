@@ -1,0 +1,4 @@
+test_id,sc_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,SC-01,localization,Switch kk ru en ja on live site,Visible text and html[lang] update to kk ru en ja,All 4 languages switched cleanly,pass,2026-12-06,docs/evidence/desktop.png,none
+T-02,SC-02,responsive,Open at 375px width and toggle menu,No horizontal scroll and menu toggles cleanly,375px view fit with working menu toggle,pass,2026-12-06,docs/evidence/mobile-375.png,none
+T-03,SC-03,privacy,Check page and repo for private data and login forms,No phone address birth date grades or login form,Confirmed clean and has_auth is false,pass,2026-12-06,src/index.html,none
