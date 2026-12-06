@@ -1,0 +1,16 @@
+{
+  "student_id": "26B030035",
+  "full_name": "Toleumurat Gulnur",
+  "group": "Tue, 16 - 19 ",
+  "site_url": "https://gulnur26b030035.rf.gd/",
+  "repo_url": "https://github.com/guumlnr/tsis01-26B030035",
+  "release_tag": "v1.0",
+  "vibe_platform": "Gemini",
+  "vibe_project_url": "https://github.com/guumlnr/tsis01-26B030035",
+  "languages": ["kk", "ru", "en", "ja"],
+  "has_auth": false,
+  "known_limitations": [
+    "Static client-side site with no backend persistence or authentication",
+    "Google Fonts require an active internet connection; system fallbacks apply offline"
+  ]
+}
