@@ -1,0 +1,4 @@
+URL: https://gulnur26b030035.rf.gd/
+Commit: v1.0
+Test credentials: see submission form / not required
+Known limitations: Static client-side site with no backend persistence or authentication; Google Fonts require network access.
