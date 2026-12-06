@@ -1,6 +1,6 @@
 # TSIS #01 — Personal Editorial Portfolio (`26B030035`)
 
-Personal portfolio website of **Toleumurat Gulnur** (`26B030035`), an 18-year-old second-year Computing and Software Engineering student at KBTU.
+Personal portfolio website of **Toleumurat Gulnur** (`26B030035`, session `Tue, 16 - 19`), an 18-year-old second-year Computing and Software Engineering student at KBTU.
 
 ## Live Links
 - **Repository:** https://github.com/guumlnr/tsis01-26B030035
